@@ -1,11 +1,11 @@
 # Sumário
 1. [Introdução](#introdução)
 2. [Modelo Casos de Uso](#modelo-casos-de-uso)
-  - [Diagrama de casos de uso](#diagrama-de-casos-de-uso)
-  - [Descrição de atores](#descrição-de-atores)
-  - [Regras de negócio](#regras-de-negócio)
-  - [Casos de uso](#casos-de-uso)
-    1. [Registrar evento (CSU 01)](#registrar-evento-csu-01)
+    * [Diagrama de casos de uso](#diagrama-de-casos-de-uso)
+    * [Descrição de atores](#descrição-de-atores)
+    * [Regras de negócio](#regras-de-negócio)
+    * [Casos de uso](#casos-de-uso)
+        1. [Registrar evento (CSU 01)](#registrar-evento-csu-01)
 
 # Introdução
 Esse projeto irá documentar o processo de análise e desenvolvimento do software IntegraTI desenvolvido pela equipe DevBTI.
