@@ -1,7 +1,7 @@
 # Sumário
 1. [Introdução](#introdução)
 2. [Diagrama de casos de uso](#diagrama-de-casos-de-uso)
-2.1. Registrar evento (CSU 01)
+    1. Registrar evento (CSU 01)
 
 
 # Introdução
