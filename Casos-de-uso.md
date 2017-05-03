@@ -10,6 +10,8 @@ Esse projeto irá documentar o processo de análise e desenvolvimento do softwar
 # Diagrama de casos de uso
 ![Diagrama de casos de uso](https://github.com/bti-imd/IntegraTI-API/blob/master/Documents/Evento%20Casos%20de%20uso.png)
 
+
+## Registrar evento (CSU 01)
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
