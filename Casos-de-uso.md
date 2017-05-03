@@ -1,6 +1,6 @@
 # Sumário
-*1 [Introdução](#introdução)
-*2 [Diagrama de casos de uso](#diagrama-de-casos-de-uso)
+* [Introdução](#introdução)
+* [Diagrama de casos de uso](#diagrama-de-casos-de-uso)
 
 
 # Introdução
