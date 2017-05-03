@@ -1,7 +1,7 @@
 Welcome to the IntegraTI-API wiki!
 
-# Páginas
-* [Casos de uso](https://github.com/bti-imd/IntegraTI-API/wiki/Casos-de-uso)
+# Módulos
+* [Eventos](https://github.com/bti-imd/IntegraTI-API/wiki/Eventos)
 
 # Referências
 * [how to markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
