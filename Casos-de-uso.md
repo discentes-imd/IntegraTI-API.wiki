@@ -25,9 +25,9 @@ Esse projeto irá documentar o processo de análise e desenvolvimento do softwar
 
 ## Registrar evento (CSU 01)
 | Tópico | Descrição|
-| --- | --- |
+| ------ | -------- |
 | Sumário  | bla |
 | Ator primário | bla |
-| Pré-condições  | Content Cell  |
-| Fluxo primário  | Content Cell  |
-| Pós-condições  | Content Cell  |
+| Pré-condições  | bla  |
+| Fluxo primário  | bla  |
+| Pós-condições  | bla  |
