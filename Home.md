@@ -1,4 +1,3 @@
-# Hello
 Welcome to the IntegraTI-API wiki!
 
 # Páginas
