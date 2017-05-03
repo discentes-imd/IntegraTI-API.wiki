@@ -31,7 +31,8 @@ Esse projeto irá documentar o processo de análise e desenvolvimento do softwar
 | Tópico | Descrição|
 | ------ | -------- |
 | Sumário  | bla |
-| Ator primário | bla |
+| Ator Primário | bla |
 | Pré-condições  | bla  |
-| Fluxo primário  | bla  |
+| Fluxo Principal  | bla  |
 | Pós-condições  | bla  |
+| Regras de Negócio | bla |
