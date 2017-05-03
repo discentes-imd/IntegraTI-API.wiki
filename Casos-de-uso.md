@@ -17,19 +17,19 @@ Esse projeto irá documentar o processo de análise e desenvolvimento do softwar
 
 ## Descrição de atores
 | Ator  | Descrição |
-| ------------- | ------------- |
+| ----: | --------- |
 | Pessoa  | Usuário do sistema, podendo ser um docente ou discente  |
 | Tempo  | Cronometro no sistema configurável para dias ou horas antes do evento  |
 
 ## Regras de negócio
 | Regra  | Descrição |
-| ------------- | ------------- |
+| -----: | --------- |
 | Exemplo de regra (RN01)  | Usuário deve estar logado para criar evento  |
 | Exemplo de regra 2 (RN02)  | O arquivo enviado para o sistema deve ter a extensão '.pdf'  |
 
 ### Registrar evento (CSU 01)
 | Tópico | Descrição|
-| ------ | -------- |
+| -----: | -------- |
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
