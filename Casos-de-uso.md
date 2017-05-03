@@ -9,6 +9,17 @@ Esse projeto irá documentar o processo de análise e desenvolvimento do softwar
 # Diagrama de casos de uso
 ![Diagrama de casos de uso](https://github.com/bti-imd/IntegraTI-API/blob/master/Documents/Evento%20Casos%20de%20uso.png)
 
+## Descrição de atores
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Pessoa  | Usuário do sistema, podendo ser um docente ou discente  |
+| Tempo  | Cronometro no sistema configurável para dias ou horas antes do evento  |
+
+## Regras de negócio
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Exemplo de regra (RN01)  | Usuário deve estar logado para criar evento  |
+| Exemplo de regra 2 (RN02)  | O arquivo enviado para o sistema deve ter a extensão '.pdf'  |
 
 ## Registrar evento (CSU 01)
 | First Header  | Second Header |
