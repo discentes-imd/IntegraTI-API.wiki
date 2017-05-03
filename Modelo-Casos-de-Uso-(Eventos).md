@@ -8,7 +8,7 @@
         1. [Registrar evento (CSU 01)](#registrar-evento-csu-01)
 
 # Introdução
-Esse projeto irá documentar o processo de análise e desenvolvimento do software IntegraTI desenvolvido pela equipe DevBTI.
+Documento referente ao modelo casos de uso do módulo de eventos do software IntegraTI desenvolvido pela equipe DevBTI.
 
 # Modelo Casos de Uso
 
