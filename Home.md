@@ -23,3 +23,10 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 
 ## Módulos
 - [Eventos](https://github.com/bti-imd/IntegraTI-API/wiki/Eventos)
+
+## Referências
+- [MVC with legos and flask](https://realpython.com/blog/python/the-model-view-controller-mvc-paradigm-summarized-with-legos/)
+- [Is flask a MVT?](http://stackoverflow.com/questions/8066199/is-flask-an-mvc-or-mtv)
+- [MVC pattern with flask](http://stackoverflow.com/questions/12547206/flask-framework-mvc-pattern)
+- [Large aplications with flask](https://www.digitalocean.com/community/tutorials/how-to-structure-large-flask-applications)
+- [Flask TodoMVC tutorial](http://simplectic.com/projects/flask-todomvc/)
