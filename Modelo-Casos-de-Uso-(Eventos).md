@@ -5,7 +5,14 @@
     - [Descrição de Atores](#descrição-de-atores)
     - [Regras de Negócio](#regras-de-negócio)
     - [Casos de Uso](#casos-de-uso)
-        1. [Registrar Evento (CSU 01)](#registrar-evento-csu-01)
+        1. [Realizar login (CSU 01)](#realizar-login-csu-01)
+        2. [Autenticar usuário pela API do sigaa (CSU 02)](#autenticar-usuario-pela-api-do-sigaa-csu-02)
+        3. [ (CSU 03)](#-csu-03)
+        4. [ (CSU 04)](#-csu-04)
+        5. [ (CSU 05)](#-csu-05)
+        6. [ (CSU 06)](#-csu-06)
+        7. [ (CSU 07)](#-csu-07)
+        8. [ (CSU 08)](#-csu-08)
 
 # Introdução
 Documento referente ao modelo casos de uso do módulo de eventos do software IntegraTI desenvolvido pela equipe DevBTI.
@@ -38,7 +45,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | bla  |
 | Regras de Negócio | bla |
 
-#### Autenticar usuario pela API sigaa (CSU 02)
+#### Autenticar usuario pela API do sigaa (CSU 02)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
