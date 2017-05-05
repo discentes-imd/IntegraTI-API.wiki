@@ -17,9 +17,12 @@ As ideias iniciais do projeto são:
 A implementação será feita utilizando uma abordagem de RESTful API. Na qual [IntegraTI-API](https://github.com/bti-imd/IntegraTI-API) fornecerá a API utilizada pela interface implementada na [IntegraTI-Web](https://github.com/bti-imd/IntegraTI-Web).
 
 ## Tecnologias utilizadas
-* Python
-* Flask
-* MySQL / PostgreSQL
+- Python
+- Flask
+- MySQL / PostgreSQL
+
+### Padrões aplicados
+- MVC
 
 ## Módulos
 - [Eventos](https://github.com/bti-imd/IntegraTI-API/wiki/Eventos)
@@ -29,6 +32,7 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [how to markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [how to markdown simpler](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 - [how to table with markdown](https://help.github.com/articles/organizing-information-with-tables/)
+
 ### MVC
 - [MVC with legos and flask](https://realpython.com/blog/python/the-model-view-controller-mvc-paradigm-summarized-with-legos/)
 - [Is flask a MVT?](http://stackoverflow.com/questions/8066199/is-flask-an-mvc-or-mtv)
