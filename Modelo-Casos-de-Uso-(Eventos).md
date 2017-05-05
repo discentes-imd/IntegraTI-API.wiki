@@ -41,7 +41,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Usuário loga no IntegraTI com sua conta |
 | Ator Primário | Usuário |
 | Pré-condições  | Usuário não estar logado no sistema e ter um login no sigaa  |
-| Fluxo Principal  | <ol><li>Usuário seleciona opção "Entrar"</li><li>Usuário insere suas dados de login do sigaa</li><li>Sistema inicia caso de uso</li><li>Sistema cria sessão para o usuário</li></ol> |
+| Fluxo Principal  | <ol><li>Usuário seleciona opção "Entrar"</li><li>Usuário insere suas dados de login do sigaa</li><li>Sistema inicia caso de uso [Autenticar usuário pela API do sigaa (CSU 02)](#autenticar-usuario-pela-api-do-sigaa-csu-02)</li><li>Sistema cria sessão para o usuário</li></ol> |
 | Pós-condições  | Usuário estar logado no sistema  |
 | Regras de Negócio | NA |
 
@@ -59,21 +59,21 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 #### Registrar evento (CSU 03)
 | Tópico | Descrição|
 | -----: | -------- |
-| Sumário  | bla |
-| Ator Primário | bla |
-| Pré-condições  | bla  |
-| Fluxo Principal  | <ol><li></li></ol>  |
-| Pós-condições  | bla  |
+| Sumário  | Usuário registra evento no sistema |
+| Ator Primário | Usuário |
+| Pré-condições  | Usuário estar logado no sistema  |
+| Fluxo Principal  | <ol><li>Usuário preenche as informações do evento</li><li>Usuário anexa o arquivo do evento</li><li>Sistema cadastra evento</li><li>Sistema inicia caso de uso [Registrar arquivo (CSU 04)](#registrar-arquivo-csu-04) passando as informações do evento criado</li></ol>  |
+| Pós-condições  | Evento estar cadastrado no sistema  |
 | Regras de Negócio | NA |
 
 #### Registrar arquivo (CSU 04)
 | Tópico | Descrição|
 | -----: | -------- |
-| Sumário  | bla |
-| Ator Primário | bla |
-| Pré-condições  | bla  |
-| Fluxo Principal  | <ol><li></li></ol>  |
-| Pós-condições  | bla  |
+| Sumário  | Sistema registra arquivo fornecido a um evento passado |
+| Ator Primário | Sistema |
+| Pré-condições  | Ter um evento recém registrado  |
+| Fluxo Principal  | <ol><li>Sistema registra o arquivo para o evento passado</li></ol>  |
+| Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | NA |
 
 #### Registrar participação em evento (CSU 05)
