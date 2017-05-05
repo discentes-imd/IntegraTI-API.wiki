@@ -41,10 +41,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Usuário loga no IntegraTI com sua conta |
 | Ator Primário | Usuário |
 | Pré-condições  | Usuário não estar logado no sistema  |
-| Fluxo Principal  | 
-- teste
-- linha 2
-- linha 3  |
+| Fluxo Principal  | <ul><li>Item 1</li><li>Item 2</li></ul> |
 | Pós-condições  | bla  |
 | Regras de Negócio | bla |
 
