@@ -25,6 +25,11 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [Eventos](https://github.com/bti-imd/IntegraTI-API/wiki/Eventos)
 
 ## Referências
+### Markdown
+- [how to markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [how to markdown simpler](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+- [how to table with markdown](https://help.github.com/articles/organizing-information-with-tables/)
+### MVC
 - [MVC with legos and flask](https://realpython.com/blog/python/the-model-view-controller-mvc-paradigm-summarized-with-legos/)
 - [Is flask a MVT?](http://stackoverflow.com/questions/8066199/is-flask-an-mvc-or-mtv)
 - [MVC pattern with flask](http://stackoverflow.com/questions/12547206/flask-framework-mvc-pattern)
