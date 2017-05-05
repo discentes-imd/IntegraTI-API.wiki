@@ -72,7 +72,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Sistema registra arquivo fornecido a um evento passado |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
-| Fluxo Principal  | <ol><li>Sistema verifica se o arquivo segue a regra de negócio RN02</li><li>Sistema registra o arquivo para o evento passado</li></ol>  |
+| Fluxo Principal  | <ol><li>Sistema verifica se o arquivo segue a [regra de negócio RN02](#regras-de-negócio)</li><li>Sistema registra o arquivo para o evento passado</li></ol>  |
 | Fluxo Alternativo 1 (arquivo não é pdf) | <ol><li>Sistema informa erro e retorna ao formulário do evento</li></ol> |
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
