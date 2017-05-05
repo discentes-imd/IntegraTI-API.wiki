@@ -22,15 +22,11 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 ## Diagrama de Casos de Uso
 ![Diagrama de Casos de Uso](https://github.com/bti-imd/IntegraTI-API/blob/master/Documents/Evento%20Casos%20de%20uso.png)
 
-<center>
-
 ## Descrição de Atores
 | Ator  | Descrição |
 | ----: | --------- |
-| Pessoa  | Usuário do sistema, podendo ser um docente ou discente  |
+| Usuário  | Usuário do sistema, podendo ser um docente ou discente  |
 | Tempo  | Cronometro no sistema configurável para dias ou horas antes do evento  |
-
-</center>
 
 ## Regras de Negócio
 | Regra  | Descrição |
@@ -42,10 +38,13 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 #### Realizar login (CSU 01)
 | Tópico | Descrição|
 | -----: | -------- |
-| Sumário  | bla |
-| Ator Primário | bla |
-| Pré-condições  | bla  |
-| Fluxo Principal  | bla  |
+| Sumário  | Usuário loga no IntegraTI com sua conta |
+| Ator Primário | Usuário |
+| Pré-condições  | Usuário não estar logado no sistema  |
+| Fluxo Principal  | 
+- teste
+- linha 2
+- linha 3  |
 | Pós-condições  | bla  |
 | Regras de Negócio | bla |
 
