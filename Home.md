@@ -1,4 +1,7 @@
-# Ideias iniciais do projeto
+# Projeto
+O IntegraTI tem o objetivo de "bla"
+
+As ideias iniciais do projeto são:
 * Autogerência de minicursos e eventos discentes e docentes (“horizontalmente”) (exposição de temas, voluntariado de apresentadores etc), com anexo dos materiais usados no evento e talvez funções de divulgaço por e-mail;
 * Organizar grupos de estudos (temporários ou não);
 * Exposição de reclamações isoladas (como chamados) na infraestrutura;
@@ -10,17 +13,13 @@
 * Publicitar agendas dos laboratórios;
 * Fácil acesso a vagas de bolsas, estágios etc. vindos filtrados do bd do SIGAA.
 
-# Sobre a implementação
+# Implementação
 A implementação será feita utilizando uma abordagem de RESTful API. Na qual [IntegraTI-API](https://github.com/bti-imd/IntegraTI-AP) fornecerá a API utilizada pela interface implementada na [IntegraTI-Web](https://github.com/bti-imd/IntegraTI-Web).
-# Tecnologias utilizadas
+
+## Tecnologias utilizadas
 * Python
 * Flask
 * MySQL / PostgreSQL
 
-# Módulos
+## Módulos
 - [Eventos](https://github.com/bti-imd/IntegraTI-API/wiki/Eventos)
-
-# Referências
-- [how to markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- [how to markdown simpler](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
-- [how to table with markdown](https://help.github.com/articles/organizing-information-with-tables/)
