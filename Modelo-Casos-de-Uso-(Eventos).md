@@ -40,8 +40,8 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | -----: | -------- |
 | Sumário  | Usuário loga no IntegraTI com sua conta |
 | Ator Primário | Usuário |
-| Pré-condições  | Usuário não estar logado no sistema  |
-| Fluxo Principal  | <ul><li>Item 1</li><li>Item 2</li></ul> |
+| Pré-condições  | Usuário não estar logado no sistema e ter um login no sigaa  |
+| Fluxo Principal  | <ol><li>Usuário seleciona opção "Entrar"</li><li>Usuário insere suas dados de login do sigaa</li><li>Sistema inicia caso de uso</li><li>Sistema cria sessão para o usuário</li></ol> |
 | Pós-condições  | bla  |
 | Regras de Negócio | bla |
 
