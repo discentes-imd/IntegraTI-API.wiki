@@ -42,18 +42,19 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Ator Primário | Usuário |
 | Pré-condições  | Usuário não estar logado no sistema e ter um login no sigaa  |
 | Fluxo Principal  | <ol><li>Usuário seleciona opção "Entrar"</li><li>Usuário insere suas dados de login do sigaa</li><li>Sistema inicia caso de uso</li><li>Sistema cria sessão para o usuário</li></ol> |
-| Pós-condições  | bla  |
-| Regras de Negócio | bla |
+| Pós-condições  | Usuário estar logado no sistema  |
+| Regras de Negócio | NA |
 
 #### Autenticar usuario pela API do sigaa (CSU 02)
 | Tópico | Descrição|
 | -----: | -------- |
-| Sumário  | bla |
-| Ator Primário | bla |
-| Pré-condições  | bla  |
-| Fluxo Principal  | bla  |
-| Pós-condições  | bla  |
-| Regras de Negócio | bla |
+| Sumário  | Sistema autentica dados do usuário com a API do Sigaa |
+| Ator Primário | Sistema |
+| Pré-condições  | NA  |
+| Fluxo Principal  | <ol><li>Sistema acessa a API do Sigaa</li><li> Sistema compara as informações recebidas do usuário com as informações do Sigaa</li><li>Sistema retorna uma autorização de login</li></ol>  |
+| Fluxo Alternativo 2. (usuário inválido no Sigaa)  |  <ol><li>Sistema retorna mensagem informando usuário inválido e bloqueando o login</li></ol> |
+| Pós-condições  | Usuário estar válidado pelo sistema e elegível para fazer login  |
+| Regras de Negócio | NA |
 
 #### Registrar evento (CSU 03)
 | Tópico | Descrição|
@@ -61,9 +62,9 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Fluxo Principal  | bla  |
+| Fluxo Principal  | <ol><li></li></ol>  |
 | Pós-condições  | bla  |
-| Regras de Negócio | bla |
+| Regras de Negócio | NA |
 
 #### Registrar arquivo (CSU 04)
 | Tópico | Descrição|
@@ -71,9 +72,9 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Fluxo Principal  | bla  |
+| Fluxo Principal  | <ol><li></li></ol>  |
 | Pós-condições  | bla  |
-| Regras de Negócio | bla |
+| Regras de Negócio | NA |
 
 #### Registrar participação em evento (CSU 05)
 | Tópico | Descrição|
@@ -81,9 +82,9 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Fluxo Principal  | bla  |
+| Fluxo Principal  | <ol><li></li></ol>  |
 | Pós-condições  | bla  |
-| Regras de Negócio | bla |
+| Regras de Negócio | NA |
 
 #### Notificar usuário (CSU 06)
 | Tópico | Descrição|
@@ -91,9 +92,9 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Fluxo Principal  | bla  |
+| Fluxo Principal  | <ol><li></li></ol>  |
 | Pós-condições  | bla  |
-| Regras de Negócio | bla |
+| Regras de Negócio | NA |
 
 #### Enviar email (CSU 07)
 | Tópico | Descrição|
@@ -101,16 +102,16 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Fluxo Principal  | bla  |
+| Fluxo Principal  | <ol><li></li></ol>  |
 | Pós-condições  | bla  |
-| Regras de Negócio | bla |
+| Regras de Negócio | NA |
 
 #### Registrar área de interesse (CSU 08)
 | Tópico | Descrição|
 | -----: | -------- |
-| Sumário  | bla |
-| Ator Primário | bla |
-| Pré-condições  | bla  |
-| Fluxo Principal  | bla  |
-| Pós-condições  | bla  |
-| Regras de Negócio | bla |
+| Sumário  | Usuário registra interesse em um tipo de evento ou em uma tag de eventos  |
+| Ator Primário | Usuário |
+| Pré-condições  | Usuário estar logado no sistema  |
+| Fluxo Principal  | <ol><li></li></ol>  |
+| Pós-condições  | Área de interesse ter sido registrada para o usuário  |
+| Regras de Negócio | NA |
