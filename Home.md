@@ -39,3 +39,4 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [MVC pattern with flask](http://stackoverflow.com/questions/12547206/flask-framework-mvc-pattern)
 - [Large aplications with flask](https://www.digitalocean.com/community/tutorials/how-to-structure-large-flask-applications)
 - [Flask TodoMVC tutorial](http://simplectic.com/projects/flask-todomvc/)
+- [Modular application with flask](http://flask.pocoo.org/docs/0.12/blueprints/)
