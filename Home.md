@@ -28,10 +28,10 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [Eventos](https://github.com/bti-imd/IntegraTI-API/wiki/Eventos)
 
 ## Referências
-### Markdown
-- [how to markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- [how to markdown simpler](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
-- [how to table with markdown](https://help.github.com/articles/organizing-information-with-tables/)
+### Flask
+- [The Flask Mega Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
+- [Flask tutorial](https://www.tutorialspoint.com/flask/)
+- [flask tutorial oficial documentation](http://flask.pocoo.org/docs/0.12/tutorial/)
 
 ### MVC
 - [MVC with legos and flask](https://realpython.com/blog/python/the-model-view-controller-mvc-paradigm-summarized-with-legos/)
@@ -40,3 +40,8 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [Large aplications with flask](https://www.digitalocean.com/community/tutorials/how-to-structure-large-flask-applications)
 - [Flask TodoMVC tutorial](http://simplectic.com/projects/flask-todomvc/)
 - [Modular application with flask](http://flask.pocoo.org/docs/0.12/blueprints/)
+
+### Markdown
+- [how to markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [how to markdown simpler](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+- [how to table with markdown](https://help.github.com/articles/organizing-information-with-tables/)
