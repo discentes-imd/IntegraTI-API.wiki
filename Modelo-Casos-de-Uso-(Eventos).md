@@ -11,10 +11,10 @@
         4. [Registrar arquivo (CSU 04)](#registrar-arquivo-csu-04)
         5. [Adicionar tag (CSU 05)](#adicionar-tag-csu-05)
         6. [Registrar tag (CSU 06)](#registrar-tag-csu-06)
-        7. [Registrar participação em evento (CSU 05)](#registrar-participação-em-evento-csu-07)
-        8. [Notificar usuário (CSU 06)](#notificar-usuário-csu-07)
-        9. [Enviar email (CSU 07)](#enviar-email-csu-09)
-        10. [Registrar área de interesse (CSU 08)](#registrar-área-de-interesse-csu-10)
+        7. [Registrar participação em evento (CSU 07)](#registrar-participação-em-evento-csu-07)
+        8. [Notificar usuário (CSU 08)](#notificar-usuário-csu-07)
+        9. [Enviar email (CSU 09)](#enviar-email-csu-09)
+        10. [Registrar área de interesse (CSU 10)](#registrar-área-de-interesse-csu-10)
 
 # Introdução
 Documento referente ao modelo casos de uso do módulo de eventos do software IntegraTI desenvolvido pela equipe DevBTI.
