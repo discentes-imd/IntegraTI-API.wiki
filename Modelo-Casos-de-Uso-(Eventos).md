@@ -9,10 +9,12 @@
         2. [Autenticar usuário pela API do sigaa (CSU 02)](#autenticar-usuario-pela-api-do-sigaa-csu-02)
         3. [Registrar evento (CSU 03)](#registrar-evento-csu-03)
         4. [Registrar arquivo (CSU 04)](#registrar-arquivo-csu-04)
-        5. [Registrar participação em evento (CSU 05)](#registrar-participação-em-evento-csu-05)
-        6. [Notificar usuário (CSU 06)](#notificar-usuário-csu-06)
-        7. [Enviar email (CSU 07)](#enviar-email-csu-07)
-        8. [Registrar área de interesse (CSU 08)](#registrar-área-de-interesse-csu-08)
+        5. [Adicionar tag (CSU 05)](#adicionar-tag-csu-05)
+        6. [Registrar tag (CSU 06)](#registrar-tag-csu-06)
+        7. [Registrar participação em evento (CSU 05)](#registrar-participação-em-evento-csu-07)
+        8. [Notificar usuário (CSU 06)](#notificar-usuário-csu-07)
+        9. [Enviar email (CSU 07)](#enviar-email-csu-09)
+        10. [Registrar área de interesse (CSU 08)](#registrar-área-de-interesse-csu-10)
 
 # Introdução
 Documento referente ao modelo casos de uso do módulo de eventos do software IntegraTI desenvolvido pela equipe DevBTI.
@@ -77,7 +79,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
 
-#### Registrar participação em evento (CSU 05)
+#### Adicionar tag (CSU 05)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
@@ -87,7 +89,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
-#### Notificar usuário (CSU 06)
+#### Registrar tag (CSU 06)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
@@ -97,7 +99,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
-#### Enviar email (CSU 07)
+#### Registrar participação em evento (CSU 07)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
@@ -107,7 +109,27 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
-#### Registrar área de interesse (CSU 08)
+#### Notificar usuário (CSU 08)
+| Tópico | Descrição|
+| -----: | -------- |
+| Sumário  | bla |
+| Ator Primário | bla |
+| Pré-condições  | bla  |
+| Fluxo Principal  | <ol><li></li></ol>  |
+| Pós-condições  | bla  |
+| Regras de Negócio | NA |
+
+#### Enviar email (CSU 09)
+| Tópico | Descrição|
+| -----: | -------- |
+| Sumário  | bla |
+| Ator Primário | bla |
+| Pré-condições  | bla  |
+| Fluxo Principal  | <ol><li></li></ol>  |
+| Pós-condições  | bla  |
+| Regras de Negócio | NA |
+
+#### Registrar área de interesse (CSU 10)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | Usuário registra interesse em um tipo de evento ou em uma tag de eventos  |
