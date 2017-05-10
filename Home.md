@@ -42,10 +42,10 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [Modular application with flask](http://flask.pocoo.org/docs/0.12/blueprints/)
 
 ### Markdown
-- [how to markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- [how to markdown simpler](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
-- [how to table with markdown](https://help.github.com/articles/organizing-information-with-tables/)
+- [How to markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [How to markdown simpler](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+- [How to table with markdown](https://help.github.com/articles/organizing-information-with-tables/)
 
 ### Git
-- [closing issues via commit](https://help.github.com/articles/closing-issues-via-commit-messages/)
+- [Closing issues via commit](https://help.github.com/articles/closing-issues-via-commit-messages/)
 - [Autolinked references and URLs](https://help.github.com/articles/autolinked-references-and-urls/)
