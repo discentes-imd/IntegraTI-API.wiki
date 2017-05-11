@@ -36,6 +36,7 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [Blueprints](http://flask.pocoo.org/docs/0.12/blueprints/#blueprints)
 #### Flask-Restplus
 - [flask-restplus](https://flask-restplus.readthedocs.io/en/stable/index.html)
+- [Building beautiful restful apis using flask-swagger-ui flask-restplus](http://michal.karzynski.pl/blog/2016/06/19/building-beautiful-restful-apis-using-flask-swagger-ui-flask-restplus/)
 
 ### MVC
 - [MVC with legos and flask](https://realpython.com/blog/python/the-model-view-controller-mvc-paradigm-summarized-with-legos/)
