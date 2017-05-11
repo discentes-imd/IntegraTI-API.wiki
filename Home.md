@@ -32,6 +32,10 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [The Flask Mega Tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 - [Flask tutorial](https://www.tutorialspoint.com/flask/)
 - [flask tutorial oficial documentation](http://flask.pocoo.org/docs/0.12/tutorial/)
+- [flask and large applications](http://flask.pocoo.org/docs/0.12/patterns/packages/)
+- [Blueprints](http://flask.pocoo.org/docs/0.12/blueprints/#blueprints)
+#### Flask-Restplus
+- [flask-restplus](https://flask-restplus.readthedocs.io/en/stable/index.html)
 
 ### MVC
 - [MVC with legos and flask](https://realpython.com/blog/python/the-model-view-controller-mvc-paradigm-summarized-with-legos/)
