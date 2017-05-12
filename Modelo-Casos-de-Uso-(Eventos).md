@@ -24,7 +24,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 # Modelo Casos de Uso
 
 ## Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](https://github.com/bti-imd/IntegraTI-API/blob/master/Documents/Evento%20Casos%20de%20uso.png)
+![Diagrama de Casos de Uso](https://github.com/discentes-imd/IntegraTI-API/blob/master/Documents/Evento%20Casos%20de%20uso.png)
 
 ## Descrição de Atores
 | Ator  | Descrição |
