@@ -14,7 +14,7 @@ As ideias iniciais do projeto são:
 * Fácil acesso a vagas de bolsas, estágios etc. vindos filtrados do bd do SIGAA.
 
 # Implementação
-A implementação será feita utilizando uma abordagem de RESTful API. Na qual [IntegraTI-API](https://github.com/bti-imd/IntegraTI-API) fornecerá a API utilizada pela interface implementada na [IntegraTI-Web](https://github.com/bti-imd/IntegraTI-Web).
+A implementação será feita utilizando uma abordagem de RESTful API. Na qual [IntegraTI-API](https://github.com/discentes-imd/IntegraTI-API) fornecerá a API utilizada pela interface implementada na [IntegraTI-Web](https://github.com/discentes-imd/IntegraTI-Web).
 
 ## Tecnologias utilizadas
 - Python
@@ -25,7 +25,7 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - MVC
 
 ## Módulos
-- [Eventos](https://github.com/bti-imd/IntegraTI-API/wiki/Eventos)
+- [Eventos](https://github.com/discentes-imd/IntegraTI-API/wiki/Eventos)
 
 ## Referências
 ### Flask
