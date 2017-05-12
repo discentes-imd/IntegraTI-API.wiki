@@ -8,13 +8,15 @@
         1. [Realizar login (CSU 01)](#realizar-login-csu-01)
         2. [Autenticar usuário pela API do sigaa (CSU 02)](#autenticar-usuario-pela-api-do-sigaa-csu-02)
         3. [Registrar evento (CSU 03)](#registrar-evento-csu-03)
-        4. [Registrar arquivo (CSU 04)](#registrar-arquivo-csu-04)
-        5. [Adicionar tag (CSU 05)](#adicionar-tag-csu-05)
-        6. [Registrar tag (CSU 06)](#registrar-tag-csu-06)
-        7. [Registrar participação em evento (CSU 07)](#registrar-participação-em-evento-csu-07)
-        8. [Notificar usuário (CSU 08)](#notificar-usuário-csu-07)
-        9. [Enviar email (CSU 09)](#enviar-email-csu-09)
-        10. [Registrar área de interesse (CSU 10)](#registrar-área-de-interesse-csu-10)
+        4. [Adicionar arquivo (CSU 04)](#adicionar-arquivo-csu-04)
+        5. [Registrar arquivo (CSU 05)](#registrar-arquivo-csu-05)
+        6. [Adicionar tag (CSU 06)](#adicionar-tag-csu-06)
+        7. [Registrar tag (CSU 07)](#registrar-tag-csu-07)
+        8. [Editar perfil (CSU 08)](#editar-perfil-csu-08)
+        9. [Registrar participação em evento (CSU 09)](#registrar-participação-em-evento-csu-09)
+        10. [Notificar usuário (CSU 10)](#notificar-usuário-csu-10)
+        11. [Enviar email (CSU 11)](#enviar-email-csu-11)
+        12. [Registrar área de interesse (CSU 12)](#registrar-área-de-interesse-csu-12)
 
 # Introdução
 Documento referente ao modelo casos de uso do módulo de eventos do software IntegraTI desenvolvido pela equipe DevBTI.
@@ -68,7 +70,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | Evento estar cadastrado no sistema  |
 | Regras de Negócio | NA |
 
-#### Registrar arquivo (CSU 04)
+#### Adicionar arquivo (CSU 04)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | Sistema registra arquivo fornecido a um evento passado |
@@ -79,7 +81,18 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
 
-#### Adicionar tag (CSU 05)
+#### Registrar arquivo (CSU 05)
+| Tópico | Descrição|
+| -----: | -------- |
+| Sumário  | Sistema registra arquivo fornecido a um evento passado |
+| Ator Primário | Sistema |
+| Pré-condições  | Ter um evento recém registrado  |
+| Fluxo Principal  | <ol><li>Sistema verifica se o arquivo segue a [regra de negócio RN02](#regras-de-negócio)</li><li>Sistema registra o arquivo para o evento passado</li></ol>  |
+| Fluxo Alternativo 1 (arquivo não é pdf) | <ol><li>Sistema informa erro e retorna ao formulário do evento</li></ol> |
+| Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
+| Regras de Negócio | RN02 |
+
+#### Adicionar tag (CSU 06)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
@@ -89,7 +102,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
-#### Registrar tag (CSU 06)
+#### Registrar tag (CSU 07)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
@@ -99,7 +112,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
-#### Registrar participação em evento (CSU 07)
+#### Editar perfil (CSU 08)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
@@ -109,7 +122,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
-#### Notificar usuário (CSU 08)
+#### Registrar participação em evento (CSU 09)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
@@ -119,7 +132,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
-#### Enviar email (CSU 09)
+#### Notificar usuário (CSU 10)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
@@ -129,7 +142,17 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
-#### Registrar área de interesse (CSU 10)
+#### Enviar email (CSU 11)
+| Tópico | Descrição|
+| -----: | -------- |
+| Sumário  | bla |
+| Ator Primário | bla |
+| Pré-condições  | bla  |
+| Fluxo Principal  | <ol><li></li></ol>  |
+| Pós-condições  | bla  |
+| Regras de Negócio | NA |
+
+#### Registrar área de interesse (CSU 12)
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | Usuário registra interesse em um tipo de evento ou em uma tag de eventos  |
