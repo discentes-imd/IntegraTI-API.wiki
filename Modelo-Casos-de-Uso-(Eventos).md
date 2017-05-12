@@ -36,7 +36,6 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Regra  | Descrição |
 | -----: | --------- |
 | Exemplo de regra (RN01)  | Usuário deve estar logado para criar evento  |
-| Arquivos em formato pdf (RN02)  | O arquivo enviado para o sistema deve ter a extensão '.pdf'  |
 
 ### Casos de Uso
 #### Realizar login (CSU 01)
@@ -73,7 +72,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 #### Adicionar arquivo (CSU 04)
 | Tópico | Descrição|
 | -----: | -------- |
-| Sumário  | Sistema registra arquivo fornecido a um evento passado |
+| Sumário  | Sistema adiciona o arquivo registrado a um evento passado |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
 | Fluxo Principal  | <ol><li>Sistema verifica se o arquivo segue a [regra de negócio RN02](#regras-de-negócio)</li><li>Sistema registra o arquivo para o evento passado</li></ol>  |
@@ -84,7 +83,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 #### Registrar arquivo (CSU 05)
 | Tópico | Descrição|
 | -----: | -------- |
-| Sumário  | Sistema registra arquivo fornecido a um evento passado |
+| Sumário  | Sistema registra arquivo fornecido |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
 | Fluxo Principal  | <ol><li>Sistema verifica se o arquivo segue a [regra de negócio RN02](#regras-de-negócio)</li><li>Sistema registra o arquivo para o evento passado</li></ol>  |
