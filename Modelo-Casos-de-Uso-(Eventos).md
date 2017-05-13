@@ -14,10 +14,10 @@
         7. [Registrar tag (CSU 07)](#registrar-tag-csu-07)
         8. [Editar perfil (CSU 08)](#editar-perfil-csu-08)
         9. [Registrar participação em evento (CSU 09)](#registrar-participação-em-evento-csu-09)
-        10. [Notificar usuário (CSU 10)](#notificar-usuário-csu-10)
-        11. [Enviar email (CSU 11)](#enviar-email-csu-11)
-        12. [Registrar área de interesse (CSU 12)](#registrar-área-de-interesse-csu-12)
-        13. [Registrar área de interesse (CSU 13)](#registrar-área-de-interesse-csu-12)
+        10. [Registrar área de interesse (CSU 10)](#registrar-área-de-interesse-csu-10)
+        11. [Gerar notificação evento criado (CSU 11)](#gerar-notificação-evento-criado-csu-11)
+        12. [Gerar notificação evento próximo](#gerar-notificação-evento-próximo-csu-12)
+        13. [Notificar usuário (CSU 13)](#notificar-usuário-csu-13)
         14. [Enviar email (CSU 14)](#registrar-área-de-interesse-csu-14)
 
 # Introdução
