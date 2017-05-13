@@ -114,7 +114,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Descrição  | Usuário altera as informações do seu ***`user`***. Esse caso de uso pode utilizar o caso de uso [Adicionar arquivo (CSU 04)](#adicionar-arquivo-csu-04) |
+| Descrição  | Usuário altera as informações do seu ***`user`*** . Esse caso de uso pode utilizar o caso de uso [Adicionar arquivo (CSU 04)](#adicionar-arquivo-csu-04) |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
