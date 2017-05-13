@@ -66,7 +66,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Usuário registra evento no sistema |
 | Ator Primário | Usuário |
 | Pré-condições  | Usuário estar logado no sistema  |
-| Descrição  | Usuário registra um ***`event`*** no sistema  |
+| Descrição  | Usuário registra um ***`event`*** no sistema. São chamados os casos de uso [Adicionar tag (CSU 06)](#adicionar-tag-csu-06) e [Adicionar arquivo (CSU 04)](#adicionar-arquivo-csu-04). Após o ato da criação do evento, é chamado o caso de uso [Gerar notificação evento criado (CSU 11)](#gerar-notificação-evento-criado-csu-11) passando as ***`tags`*** do evento  |
 | Pós-condições  | Evento estar cadastrado no sistema  |
 | Regras de Negócio | NA |
 
@@ -76,7 +76,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Sistema adiciona o arquivo registrado a uma entidade passado |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
-| Descrição  | Usuário adiciona relação entre ***`file`*** e uma entidade ***`x`*** passada  |
+| Descrição  | É recebido um arquivo e é chamado o caso de uso [Registrar arquivo (CSU 05)](#registrar-arquivo-csu-05) passando o arquivo. Após isso é adicionado relação entre o ***`file`*** registrado e uma entidade ***`x`*** passada  |
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
 
@@ -86,7 +86,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Sistema registra arquivo fornecido |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
-| Descrição  | Usuário registra um ***`file`*** no sistema |
+| Descrição  | Sistema registra um ***`file`*** no sistema |
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
 
@@ -144,9 +144,9 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
-| Ator Primário | bla |
+| Ator Primário | Sistema |
 | Pré-condições  | bla  |
-| Descrição  | Sistema notifica usuários que tenham ***`participation`*** registrado que a data do ***`event`*** está próxima. Ou que foi registrado |
+| Descrição  | Sistema recebe um conjunto de tags de um evento criado. O sistema irá gerar notificaçãos para os ***`users`*** que tenham as ***`tags`*** recebidas cadastradas como interesse no caso de uso [Registrar área de interesse (CSU 11)](#registrar-área-de-interesse-csu-11). Essas notificações geradas são passadas para o caso de uso [Notificar usuário (CSU 13)](#notificar-usuário-csu-13) |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
@@ -154,9 +154,9 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
-| Ator Primário | bla |
+| Ator Primário | Tempo |
 | Pré-condições  | bla  |
-| Descrição  | Sistema notifica usuários que tenham ***`participation`*** registrado que a data do ***`event`*** está próxima. Ou que foi registrado |
+| Descrição  | Sistema gera uma notificação de que um ***`user`*** que tem ***`participation`*** registrado na qual o ***`event`*** está próxima de acontecer. Essa notificação é passada para o caso de uso [Notificar usuário (CSU 13)](#notificar-usuário-csu-13) |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
@@ -164,9 +164,9 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
-| Ator Primário | bla |
+| Ator Primário | Sistema |
 | Pré-condições  | bla  |
-| Descrição  | Sistema notifica usuários que tenham ***`participation`*** registrado que a data do ***`event`*** está próxima. Ou que foi registrado |
+| Descrição  | Sistema recebe uma notificação e chama o caso de uso [Enviar email (CSU 14)](#enviar-email-csu-14) passando junto com a notificação um ***`user`*** |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
@@ -174,8 +174,8 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Tópico | Descrição|
 | -----: | -------- |
 | Sumário  | bla |
-| Ator Primário | bla |
+| Ator Primário | Sistema |
 | Pré-condições  | bla  |
-| Descrição  | <ol><li></li></ol>  |
+| Descrição  | Sistema envia a notificação por email para o ***`user`*** passado  |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
