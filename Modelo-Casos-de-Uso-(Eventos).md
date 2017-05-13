@@ -44,7 +44,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Usuário loga no IntegraTI com sua conta |
 | Ator Primário | Usuário |
 | Pré-condições  | Usuário não estar logado no sistema e ter um login no sigaa  |
-| Descrição  | <ol><li>Usuário seleciona opção "Entrar"</li><li>Usuário insere suas dados de login do sigaa</li><li>Sistema inicia caso de uso [Autenticar usuário pela API do sigaa (CSU 02)](#autenticar-usuario-pela-api-do-sigaa-csu-02)</li><li>Sistema cria sessão para o usuário</li></ol> |
+| Descrição  | Usuário informa seus dados e o sistema faz o login dele, utilizando o caso de uso [Autenticar usuário pela API do sigaa (CSU 02)](#autenticar-usuario-pela-api-do-sigaa-csu-02) |
 | Pós-condições  | Usuário estar logado no sistema  |
 | Regras de Negócio | NA |
 
@@ -54,8 +54,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Sistema autentica dados do usuário com a API do Sigaa |
 | Ator Primário | Sistema |
 | Pré-condições  | NA  |
-| Descrição  | <ol><li>Sistema acessa a API do Sigaa</li><li> Sistema compara as informações recebidas do usuário com as informações do Sigaa</li><li>Sistema retorna uma autorização de login</li></ol>  |
-| Fluxo Alternativo 2. (usuário inválido no Sigaa)  |  <ol><li>Sistema retorna mensagem informando usuário inválido e bloqueando o login</li></ol> |
+| Descrição  | Sistema chama a api de login do sigaa e pega informações sobre o sigaa do aluno. Caso o aluno não tenha conta no sigaa é retornado um erro. Esse caso de uso retorna um status se o usuário pode ser logado ou não no sistema  |
 | Pós-condições  | Usuário estar válidado pelo sistema e elegível para fazer login  |
 | Regras de Negócio | NA |
 
@@ -65,18 +64,17 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Usuário registra evento no sistema |
 | Ator Primário | Usuário |
 | Pré-condições  | Usuário estar logado no sistema  |
-| Descrição  | <ol><li>Usuário preenche as informações do evento</li><li>Usuário anexa o arquivo do evento</li><li>Sistema cadastra evento</li><li>Sistema inicia caso de uso [Registrar arquivo (CSU 04)](#registrar-arquivo-csu-04) passando as informações do evento criado</li></ol>  |
+| Descrição  | Usuário registra um ```event``` no sistema  |
 | Pós-condições  | Evento estar cadastrado no sistema  |
 | Regras de Negócio | NA |
 
 #### Adicionar arquivo (CSU 04)
 | Tópico | Descrição|
 | -----: | -------- |
-| Sumário  | Sistema adiciona o arquivo registrado a um evento passado |
+| Sumário  | Sistema adiciona o arquivo registrado a uma entidade passado |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
-| Descrição  | <ol><li>Sistema verifica se o arquivo segue a [regra de negócio RN02](#regras-de-negócio)</li><li>Sistema registra o arquivo para o evento passado</li></ol>  |
-| Fluxo Alternativo 1 (arquivo não é pdf) | <ol><li>Sistema informa erro e retorna ao formulário do evento</li></ol> |
+| Descrição  | Usuário adiciona relação entre ```file``` e uma entidade ```x``` passada  |
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
 
@@ -86,8 +84,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Sistema registra arquivo fornecido |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
-| Descrição  | <ol><li>Sistema verifica se o arquivo segue a [regra de negócio RN02](#regras-de-negócio)</li><li>Sistema registra o arquivo para o evento passado</li></ol>  |
-| Fluxo Alternativo 1 (arquivo não é pdf) | <ol><li>Sistema informa erro e retorna ao formulário do evento</li></ol> |
+| Descrição  | Usuário registra um ```file``` no sistema |
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
 
@@ -97,7 +94,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Descrição  | <ol><li></li></ol>  |
+| Descrição  | Usuário adiciona relação entre vários ```tag``` e um ```event``` |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
@@ -107,7 +104,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Descrição  | <ol><li></li></ol>  |
+| Descrição  | Usuário registra um ```tag``` no sistema  |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
@@ -117,7 +114,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Descrição  | <ol><li></li></ol>  |
+| Descrição  | Usuário altera as informações do seu ```user```. Esse caso de uso pode utilizar o caso de uso [Adicionar arquivo (CSU 04)](#adicionar-arquivo-csu-04) |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
