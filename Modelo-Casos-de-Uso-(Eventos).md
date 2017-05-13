@@ -74,7 +74,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Sistema adiciona o arquivo registrado a uma entidade passado |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
-| Descrição  | Usuário adiciona relação entre ```*file*``` e uma entidade ```*x*``` passada  |
+| Descrição  | Usuário adiciona relação entre ***`file`*** e uma entidade ***`x`*** passada  |
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
 
@@ -84,7 +84,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Sistema registra arquivo fornecido |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
-| Descrição  | Usuário registra um ```file``` no sistema |
+| Descrição  | Usuário registra um ***`file`*** no sistema |
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
 
@@ -94,7 +94,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Descrição  | Usuário adiciona relação entre vários ```tag``` e um ```event``` |
+| Descrição  | Usuário adiciona relação entre vários ***`tag`*** e um ***`event`*** |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
@@ -104,7 +104,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Descrição  | Usuário registra um ```tag``` no sistema  |
+| Descrição  | Usuário registra um ***`tag`*** no sistema  |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
@@ -114,7 +114,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Descrição  | Usuário altera as informações do seu ```user```. Esse caso de uso pode utilizar o caso de uso [Adicionar arquivo (CSU 04)](#adicionar-arquivo-csu-04) |
+| Descrição  | Usuário altera as informações do seu ***`user`***. Esse caso de uso pode utilizar o caso de uso [Adicionar arquivo (CSU 04)](#adicionar-arquivo-csu-04) |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
