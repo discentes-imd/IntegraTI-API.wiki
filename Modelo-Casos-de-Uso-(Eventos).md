@@ -18,7 +18,7 @@
         11. [Gerar notificação evento criado (CSU 11)](#gerar-notificação-evento-criado-csu-11)
         12. [Gerar notificação evento próximo (CSU 12)](#gerar-notificação-evento-próximo-csu-12)
         13. [Notificar usuário (CSU 13)](#notificar-usuário-csu-13)
-        14. [Enviar email (CSU 14)](#registrar-área-de-interesse-csu-14)
+        14. [Enviar email (CSU 14)](#enviar-email-csu-14)
 
 # Introdução
 Documento referente ao modelo casos de uso do módulo de eventos do software IntegraTI desenvolvido pela equipe DevBTI.
