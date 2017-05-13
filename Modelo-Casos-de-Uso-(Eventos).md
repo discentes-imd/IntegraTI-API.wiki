@@ -17,6 +17,8 @@
         10. [Notificar usuário (CSU 10)](#notificar-usuário-csu-10)
         11. [Enviar email (CSU 11)](#enviar-email-csu-11)
         12. [Registrar área de interesse (CSU 12)](#registrar-área-de-interesse-csu-12)
+        13. [Registrar área de interesse (CSU 13)](#registrar-área-de-interesse-csu-12)
+        14. [Enviar email (CSU 14)](#registrar-área-de-interesse-csu-14)
 
 # Introdução
 Documento referente ao modelo casos de uso do módulo de eventos do software IntegraTI desenvolvido pela equipe DevBTI.
@@ -124,36 +126,56 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | bla |
 | Ator Primário | bla |
 | Pré-condições  | bla  |
-| Descrição  | <ol><li></li></ol>  |
+| Descrição  | Usuário registra um ***`participation`*** no sistema |
 | Pós-condições  | bla  |
 | Regras de Negócio | NA |
 
-#### Notificar usuário (CSU 10)
+#### Registrar área de interesse (CSU 10)
 | Tópico | Descrição|
 | -----: | -------- |
-| Sumário  | bla |
-| Ator Primário | bla |
-| Pré-condições  | bla  |
-| Descrição  | <ol><li></li></ol>  |
-| Pós-condições  | bla  |
-| Regras de Negócio | NA |
-
-#### Enviar email (CSU 11)
-| Tópico | Descrição|
-| -----: | -------- |
-| Sumário  | bla |
-| Ator Primário | bla |
-| Pré-condições  | bla  |
-| Descrição  | <ol><li></li></ol>  |
-| Pós-condições  | bla  |
-| Regras de Negócio | NA |
-
-#### Registrar área de interesse (CSU 12)
-| Tópico | Descrição|
-| -----: | -------- |
-| Sumário  | Usuário registra interesse em um tipo de evento ou em uma tag de eventos  |
+| Sumário  | Usuário registra interesse em um tipo de evento  |
 | Ator Primário | Usuário |
 | Pré-condições  | Usuário estar logado no sistema  |
+| Descrição  | Usuário registra uma relação entre ***`user`*** e ***`tag`*** |
+| Pós-condições  | Área de interesse ter sido registrada para o usuário |
+| Regras de Negócio | NA |
+
+#### Gerar notificação evento criado (CSU 11)
+| Tópico | Descrição|
+| -----: | -------- |
+| Sumário  | bla |
+| Ator Primário | bla |
+| Pré-condições  | bla  |
+| Descrição  | Sistema notifica usuários que tenham ***`participation`*** registrado que a data do ***`event`*** está próxima. Ou que foi registrado |
+| Pós-condições  | bla  |
+| Regras de Negócio | NA |
+
+#### Gerar notificação evento próximo (CSU 12)
+| Tópico | Descrição|
+| -----: | -------- |
+| Sumário  | bla |
+| Ator Primário | bla |
+| Pré-condições  | bla  |
+| Descrição  | Sistema notifica usuários que tenham ***`participation`*** registrado que a data do ***`event`*** está próxima. Ou que foi registrado |
+| Pós-condições  | bla  |
+| Regras de Negócio | NA |
+
+#### Notificar usuário (CSU 13)
+| Tópico | Descrição|
+| -----: | -------- |
+| Sumário  | bla |
+| Ator Primário | bla |
+| Pré-condições  | bla  |
+| Descrição  | Sistema notifica usuários que tenham ***`participation`*** registrado que a data do ***`event`*** está próxima. Ou que foi registrado |
+| Pós-condições  | bla  |
+| Regras de Negócio | NA |
+
+#### Enviar email (CSU 14)
+| Tópico | Descrição|
+| -----: | -------- |
+| Sumário  | bla |
+| Ator Primário | bla |
+| Pré-condições  | bla  |
 | Descrição  | <ol><li></li></ol>  |
-| Pós-condições  | Área de interesse ter sido registrada para o usuário  |
+| Pós-condições  | bla  |
 | Regras de Negócio | NA |
