@@ -64,7 +64,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Usuário registra evento no sistema |
 | Ator Primário | Usuário |
 | Pré-condições  | Usuário estar logado no sistema  |
-| Descrição  | Usuário registra um ```*event*``` no sistema  |
+| Descrição  | Usuário registra um *```event```* no sistema  |
 | Pós-condições  | Evento estar cadastrado no sistema  |
 | Regras de Negócio | NA |
 
