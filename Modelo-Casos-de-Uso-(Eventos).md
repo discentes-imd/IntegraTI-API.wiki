@@ -64,7 +64,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Usuário registra evento no sistema |
 | Ator Primário | Usuário |
 | Pré-condições  | Usuário estar logado no sistema  |
-| Descrição  | Usuário registra um ```event``` no sistema  |
+| Descrição  | Usuário registra um ```*event*``` no sistema  |
 | Pós-condições  | Evento estar cadastrado no sistema  |
 | Regras de Negócio | NA |
 
@@ -74,7 +74,7 @@ Documento referente ao modelo casos de uso do módulo de eventos do software Int
 | Sumário  | Sistema adiciona o arquivo registrado a uma entidade passado |
 | Ator Primário | Sistema |
 | Pré-condições  | Ter um evento recém registrado  |
-| Descrição  | Usuário adiciona relação entre ```file``` e uma entidade ```x``` passada  |
+| Descrição  | Usuário adiciona relação entre ```*file*``` e uma entidade ```*x*``` passada  |
 | Pós-condições  | O arquivo ter sido registrado pra o evento passado  |
 | Regras de Negócio | RN02 |
 
