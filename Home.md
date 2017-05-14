@@ -19,6 +19,8 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 ## Tecnologias utilizadas
 - Python
 - Flask
+- Flask-Restplus
+- Flask-SQLAlchemy
 - MySQL / PostgreSQL
 
 ### Padrões aplicados
