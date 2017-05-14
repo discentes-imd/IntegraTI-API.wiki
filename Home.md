@@ -37,6 +37,15 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 #### Flask-Restplus
 - [flask-restplus](https://flask-restplus.readthedocs.io/en/stable/index.html)
 - [Building beautiful restful apis using flask-swagger-ui and flask-restplus](http://michal.karzynski.pl/blog/2016/06/19/building-beautiful-restful-apis-using-flask-swagger-ui-flask-restplus/)
+#### Flask-SQLAlchemy
+- [one to many](http://flask-sqlalchemy.pocoo.org/2.1/models/#one-to-many-relationships)
+- [many to many](http://flask-sqlalchemy.pocoo.org/2.1/models/#many-to-many-relationships)
+- [many to many backref](http://stackoverflow.com/questions/25632905/flask-sqlalchemy-relationship)
+- [join conditions](http://docs.sqlalchemy.org/en/latest/orm/join_conditions.html)
+- [basic relationships](http://docs.sqlalchemy.org/en/latest/orm/basic_relationships.html)
+- [three way many to many relationship](http://stackoverflow.com/questions/23035662/how-to-three-way-many-to-many-relationship-in-flask-sqlalchemy)
+#### Flask-Marshmallow
+- [flask-marshmallow](https://flask-marshmallow.readthedocs.io/en/latest/)
 
 ### MVC
 - [MVC with legos and flask](https://realpython.com/blog/python/the-model-view-controller-mvc-paradigm-summarized-with-legos/)
