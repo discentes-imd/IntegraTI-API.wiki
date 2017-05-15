@@ -47,6 +47,8 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [basic relationships](http://docs.sqlalchemy.org/en/latest/orm/basic_relationships.html)
 - [three way many to many relationship](http://stackoverflow.com/questions/23035662/how-to-three-way-many-to-many-relationship-in-flask-sqlalchemy)
 - [switching from sqlite to mysql](http://stackoverflow.com/questions/27766794/switching-from-sqlite-to-mysql-with-flask-sqlalchemy)
+#### Flask-Migrate
+- [flask-migrate documentation](https://flask-migrate.readthedocs.io)
 #### Flask-Marshmallow
 - [flask-marshmallow](https://flask-marshmallow.readthedocs.io/en/latest/)
 
