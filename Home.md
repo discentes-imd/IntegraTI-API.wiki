@@ -21,7 +21,10 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - Flask
 - Flask-Restplus
 - Flask-SQLAlchemy
-- MySQL / PostgreSQL
+- Flask-Migrate
+- Flask-Script
+- PyMySQL
+- MySQL
 
 ### Padrões aplicados
 - MVC
